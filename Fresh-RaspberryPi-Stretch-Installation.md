@@ -30,6 +30,10 @@ Install MySQL and related PHP Libraries
 sudo apt-get install mysql-server php-mysql -y
 sudo service apache2 restart
 ```
+Configure MySQL. Be sure to capture the password you configure here!!
+```
+sudo mysql_secure_installation
+```
 
 It is useful to be able to easily manipulate the SQL backend on occasion.  It is recommended to use PHPMyAdmin for this
 ```
