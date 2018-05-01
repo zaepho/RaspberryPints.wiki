@@ -1,0 +1,44 @@
+# Stretch Install
+TODO
+
+# Updates and Pre-Requisites
+Start from the most up to date position possible
+```
+sudo apt-get update
+sudo apt-get upgrade -y
+```
+
+Install Apache Webserver
+```
+sudo apt-get install apache2 -y
+sudo a2enmod rewrite
+sudo service apache2 restart
+```
+Install PHP
+```
+sudo apt-get install php libapache2-mod-php -y
+cd /var/www/html
+sudo touch phpinfo.php
+sudo  echo "<?php phpinfo(); ?>" >> phpinfo.php
+sudo service apache2 restart
+```
+Launch a browser and point it to http://<IP address of the Pi>/phpinfo.php
+You should see a page with a bunch of detailed information about PHP on it.
+
+Install MySQL and related PHP Libraries
+```
+sudo apt-get install mysql-server php-mysql -y
+sudo service apache2 restart
+```
+
+It is useful to be able to easily manipulate the SQL backend on occasion.  It is recommended to use PHPMyAdmin for this
+```
+sudo apt-get install phpmyadmin -y
+```
+# Raspberry Pints Installation
+
+TODO
+
+# Optional Flow Meters Setup
+
+TODO
