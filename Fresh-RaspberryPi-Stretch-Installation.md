@@ -41,7 +41,14 @@ sudo apt-get install phpmyadmin -y
 ```
 # Raspberry Pints Installation
 
-TODO
+* Download RPints source to desired web directory (probably /var/www/html)
+* From a shell:
+	* Navigate to the RPints directory and execute the commands
+```
+./install_composer.sh
+php composer.phar update
+```
+* Run the setup wizard located at http://servername/RPintsPath/install/
 
 # Optional Flow Meters Setup
 
